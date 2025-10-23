@@ -1,0 +1,33 @@
+#root { max-width: 1200px; margin: 0 auto; padding: 1rem; }
+.app-layout { display: grid; grid-template-columns: 260px 1fr 340px; gap: 1rem; }
+.history { background: #f7f7f9; border: 1px solid #e5e7eb; border-radius: 8px; padding: .5rem; overflow: auto; }
+.history-header { display: flex; align-items: center; justify-content: space-between; }
+.history ul { list-style: none; padding: 0; margin: .5rem 0; }
+.history li { margin-bottom: .25rem; }
+.history button { width: 100%; text-align: left; background: transparent; border: none; padding: .5rem; border-radius: 6px; cursor: pointer; }
+.history button:hover { background: #eef2ff; }
+.history button.active { background: #e0e7ff; font-weight: 600; }
+
+.chat { display: flex; flex-direction: column; height: calc(100vh - 4rem); border: 1px solid #e5e7eb; border-radius: 8px; }
+.chat-header { display: flex; align-items: center; justify-content: space-between; padding: .75rem 1rem; border-bottom: 1px solid #e5e7eb; }
+.news-box input { width: 280px; padding: .5rem .6rem; border-radius: 6px; border: 1px solid #d1d5db; }
+.messages { flex: 1; overflow: auto; padding: 1rem; background: #fafafa; }
+.message { margin-bottom: .75rem; display: flex; }
+.message.user { justify-content: flex-end; }
+.message.assistant { justify-content: flex-start; }
+.bubble { max-width: 70%; padding: .6rem .8rem; border-radius: 12px; line-height: 1.4; white-space: pre-wrap; }
+.message.user .bubble { background: #dbeafe; border: 1px solid #bfdbfe; }
+.message.assistant .bubble { background: #f3f4f6; border: 1px solid #e5e7eb; }
+.composer { display: flex; gap: .5rem; padding: .75rem; border-top: 1px solid #e5e7eb; }
+.composer textarea { flex: 1; resize: none; padding: .6rem .7rem; border-radius: 8px; border: 1px solid #d1d5db; }
+.composer button { padding: .6rem 1rem; border-radius: 8px; border: 1px solid #6366f1; background: #6366f1; color: white; cursor: pointer; }
+.composer button:disabled { background: #a5b4fc; border-color: #a5b4fc; cursor: not-allowed; }
+
+.schemes-panel { background: #f7f7f9; border: 1px solid #e5e7eb; border-radius: 8px; padding: .5rem; overflow: auto; }
+.schemes-panel h3 { margin: .5rem; }
+.scheme-item { border: 1px solid #e5e7eb; background: white; border-radius: 8px; padding: .5rem .75rem; margin-bottom: .5rem; }
+.scheme-header { display: flex; align-items: center; justify-content: space-between; }
+.score { color: #6b7280; font-size: .85rem; }
+
+.card { border: 1px solid #e5e7eb; border-radius: 8px; padding: .75rem; background: white; }
+.status { margin-top: .5rem; color: #374151; }
